@@ -2412,8 +2412,8 @@ function exportPendingSales() {
 
     /* Las claves se leen de localStorage. Si faltan, el asistente muestra
        dos campos debajo del buscador para pegarlas (ya no usa prompt(), que Brave/Chrome bloquean). */
-    const TAVILY_KEY_FIJA = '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';
-    const GROQ_KEY_FIJA = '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';
+    const TAVILY_KEY_FIJA = '';
+    const GROQ_KEY_FIJA = '';
     const getTavilyKey = () => (localStorage.getItem('vsb-tavily-key') || TAVILY_KEY_FIJA).trim();
     const getGroqKey = () => (localStorage.getItem('vsb-groq-key') || GROQ_KEY_FIJA).trim();
 
